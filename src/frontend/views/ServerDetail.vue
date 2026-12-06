@@ -40,8 +40,7 @@
             <OsIcon :os="server.os" />
           </span>
           <span>{{ server.name || 'Loading...' }}</span>
-          <span style="color: var(--text-muted);">:~#</span>
-        </div>
+       </div>
         <span class="status-badge" :class="{ online: isOnline, offline: !isOnline }">
           <span class="pulse-dot" :class="{ online: isOnline, offline: !isOnline }"></span>
           <span>{{ isOnline ? trans.online : trans.offline }}</span>
